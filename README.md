@@ -31,7 +31,7 @@ __💼Fullstack Developer | 🧠Producer__
 ---
 
 
-Check out my __[portfolio]([https://src-web-portfolio.vercel.app/)__ with case studies, breakdowns, and project details.
+Check out my __[portfolio](https://src-web-portfolio.vercel.app/)__ with case studies, breakdowns, and project details.
 
 ## Reach out
 
